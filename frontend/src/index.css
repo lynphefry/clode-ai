@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+body {
+  @apply bg-ivory text-slate-ink dark:bg-ink dark:text-ivory font-body transition-colors duration-300;
+}
+
+.font-display { font-family: 'Fraunces', serif; }
+
+.eyebrow {
+  @apply font-mono text-xs tracking-[0.2em] uppercase text-gold dark:text-gold-bright;
+}
+
+.card {
+  @apply rounded-2xl border border-ivory-line dark:border-ink-line bg-white/60 dark:bg-ink-soft/70 backdrop-blur-sm;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-slate-ink dark:bg-gold text-ivory dark:text-ink px-6 py-3 font-body font-semibold text-sm tracking-wide hover:opacity-90 transition;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-slate-ink/30 dark:border-ivory/30 px-6 py-3 font-body font-semibold text-sm tracking-wide hover:border-gold hover:text-gold transition;
+}
+
+/* Signature element: agent console node line */
+.agent-line {
+  background: linear-gradient(90deg, transparent, rgba(201,162,75,0.55), transparent);
+}
+
+.node-dot {
+  box-shadow: 0 0 0 3px rgba(201,162,75,0.15);
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(201,162,75,0.35); border-radius: 8px; }
